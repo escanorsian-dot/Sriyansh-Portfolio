@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page-transition.css">
+
+</head>
+
+<body>
+
+<div id="bg"></div>
+<div class="page-transition active" id="transition"></div>
+<div class="back-btn" onclick="goBack()">←</div>
+
+<div class="page">
+
+  <h1>Projects</h1>
+
+  <ul>
+    <li>🔥 Anime Portfolio UI</li>
+    <li>⚡ Interactive Dashboard</li>
+    <li>🌊 Ripple UI Effects</li>
+  </ul>
+
+</div>
+
+<script>
+window.addEventListener("load", ()=>{
+  document.getElementById("transition").classList.remove("active");
+});
+</script>
+<script src="page-transition.js"></script>
+
+</body>
+</html>

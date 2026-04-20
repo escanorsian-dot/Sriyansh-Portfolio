@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sriyansh UI</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="page-transition.css">
+</head>
+
+<body>
+
+<script>
+function removeTransition(){
+  const t = document.getElementById("transition");
+  if(t){
+    t.classList.remove("active");
+  }
+}
+
+/* NORMAL LOAD */
+window.addEventListener("load", removeTransition);
+
+/* 🔥 BACK BUTTON FIX (IMPORTANT) */
+window.addEventListener("pageshow", function(event){
+  if(event.persisted){
+    removeTransition();
+  }
+});
+</script>
+<div class="page-transition" id="transition"></div>
+
+
+<div id="bg"></div>
+
+<!-- EMBERS -->
+<script>
+for(let i=0;i<50;i++){
+  const p=document.createElement('div');
+  p.className='particle';
+  p.style.left=Math.random()*100+'vw';
+  p.style.animationDuration=(5+Math.random()*5)+'s';
+  document.body.appendChild(p);
+}
+</script>
+
+<div class="stage">
+
+  <div class="hover-zone">
+
+    <!-- CENTER -->
+    <div class="center">
+      <div class="circle"></div>
+      <div class="name">Sriyansh</div>
+    </div>
+
+    <div class="cards">
+
+      <div class="card c1" onclick="openCard(this)">
+        📱 Instagram<br>@yourhandle
+      </div>
+
+      <div class="card c2" onclick="openCard(this)">
+        💻 Skills<br>Web Dev, AI
+      </div>
+
+      <div class="card c3" onclick="openCard(this)">
+        📜 Certificates<br>5+
+      </div>
+
+      <div class="card c4" onclick="openCard(this)">
+        📞 Contact<br>+91 XXXXXXXX
+      </div>
+
+    </div>
+
+    <!-- EXPANDED VIEW -->
+ <!-- EXPANDED VIEW -->
+<div class="card-expanded" id="expanded">
+  <div class="close" onclick="closeCard()">✕</div>
+  <div id="expandedContent"></div>
+</div>
+
+<div class="orbit">
+  <svg class="energy-lines" viewBox="0 0 600 600">
+    <line class="bolt b1" x1="300" y1="40"  x2="540" y2="220"/>
+    <line class="bolt b2" x1="540" y1="220" x2="460" y2="480"/>
+    <line class="bolt b3" x1="460" y1="480" x2="140" y2="480"/>
+    <line class="bolt b4" x1="140" y1="480" x2="60"  y2="220"/>
+    <line class="bolt b5" x1="60"  y1="220" x2="300" y2="40"/>
+
+    <circle class="pulse p1" r="4"/>
+    <circle class="pulse p2" r="4"/>
+    <circle class="pulse p3" r="4"/>
+    <circle class="pulse p4" r="4"/>
+    <circle class="pulse p5" r="4"/>
+  </svg>
+
+  <div class="rotator">
+    <div class="node n1" onclick="goToPage('about.html')">
+      <span>About</span>
+    </div>
+    <div class="node n2" onclick="goToPage('certificates.html')">
+      <span>Certificates</span>
+    </div>
+    <div class="node n3" onclick="goToPage('contact.html')">
+      <span>Contacts</span>
+    </div>
+    <div class="node n4" onclick="goToPage('projects.html')">
+      <span>Projects</span>
+    </div>
+    <div class="node n5" onclick="goToPage('skills.html')">
+      <span>Skills</span>
+    </div>
+</div>
+<script src="page-transition.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+</html>
